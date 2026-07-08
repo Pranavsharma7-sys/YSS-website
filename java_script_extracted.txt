@@ -1,0 +1,220 @@
+/* ============================================================
+   YAKSHA SMRITI STUDIOS — Main JavaScript
+   Smooth scroll, scroll reveals, testimonial carousel,
+   magnetic buttons, mobile nav, and back-to-top.
+   ============================================================ */
+
+(function () {
+  'use strict';
+
+  /* ----------------------------------------------------------
+     1. LENIS SMOOTH SCROLL
+     ---------------------------------------------------------- */
+  const lenis = new Lenis({
+    duration: 1.2,
+    easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+    smooth: true,
+  });
+
+  function raf(time) {
+    lenis.raf(time);
+    requestAnimationFrame(raf);
+  }
+  requestAnimationFrame(raf);
+
+  // Anchor click handling for smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+    anchor.addEventListener('click', function (evt) {
+      evt.preventDefault();
+      var targetId = this.getAttribute('href');
+      if (targetId === '#') return;
+      var targetEl = document.querySelector(targetId);
+      if (targetEl) {
+        lenis.scrollTo(targetEl, { offset: -60 });
+        // Close mobile nav if open
+        var navLinks = document.getElementById('navLinks');
+        var navToggle = document.getElementById('navToggle');
+        if (navLinks && navLinks.classList.contains('open')) {
+          navLinks.classList.remove('open');
+          navToggle.classList.remove('active');
+        }
+      }
+    });
+  });
+
+  /* ----------------------------------------------------------
+     2. NAVBAR — Scroll Effect
+     ---------------------------------------------------------- */
+  var mainNav = document.getElementById('mainNav');
+
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 80) {
+      mainNav.classList.add('scrolled');
+    } else {
+      mainNav.classList.remove('scrolled');
+    }
+  });
+
+  /* ----------------------------------------------------------
+     3. MOBILE NAV TOGGLE
+     ---------------------------------------------------------- */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+
+  navToggle.addEventListener('click', function () {
+    navLinks.classList.toggle('open');
+    navToggle.classList.toggle('active');
+  });
+
+  /* ----------------------------------------------------------
+     4. SCROLL REVEAL ANIMATIONS
+     ---------------------------------------------------------- */
+  var revealElements = document.querySelectorAll('.reveal');
+
+  var revealObserver = new IntersectionObserver(
+    function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+  );
+
+  revealElements.forEach(function (el) {
+    revealObserver.observe(el);
+  });
+
+  // Fallback: force all visible after 2.5s (iframe/small viewport safety)
+  setTimeout(function () {
+    revealElements.forEach(function (el) {
+      el.classList.add('visible');
+    });
+  }, 2500);
+
+  /* ----------------------------------------------------------
+     5. TESTIMONIAL CAROUSEL
+     ---------------------------------------------------------- */
+  var testimonialTrack = document.getElementById('testimonialTrack');
+  var prevBtn = document.getElementById('prevBtn');
+  var nextBtn = document.getElementById('nextBtn');
+  var dotsContainer = document.getElementById('testimonialDots');
+  var allDots = dotsContainer.querySelectorAll('.testimonial-dot');
+  var totalSlides = testimonialTrack.children.length;
+  var currentSlide = 0;
+  var autoplayInterval = null;
+
+  function goToSlide(index) {
+    if (index < 0) index = totalSlides - 1;
+    if (index >= totalSlides) index = 0;
+    currentSlide = index;
+    testimonialTrack.style.transform = 'translateX(-' + (currentSlide * 100) + '%)';
+
+    allDots.forEach(function (dot, i) {
+      dot.classList.toggle('active', i === currentSlide);
+    });
+  }
+
+  prevBtn.addEventListener('click', function () {
+    goToSlide(currentSlide - 1);
+    resetAutoplay();
+  });
+
+  nextBtn.addEventListener('click', function () {
+    goToSlide(currentSlide + 1);
+    resetAutoplay();
+  });
+
+  allDots.forEach(function (dot) {
+    dot.addEventListener('click', function () {
+      goToSlide(parseInt(this.dataset.index, 10));
+      resetAutoplay();
+    });
+  });
+
+  function startAutoplay() {
+    autoplayInterval = setInterval(function () {
+      goToSlide(currentSlide + 1);
+    }, 5000);
+  }
+
+  function resetAutoplay() {
+    clearInterval(autoplayInterval);
+    startAutoplay();
+  }
+
+  startAutoplay();
+
+  /* ----------------------------------------------------------
+     6. MAGNETIC BUTTON EFFECT
+     ---------------------------------------------------------- */
+  var magneticEls = document.querySelectorAll('.magnetic');
+
+  magneticEls.forEach(function (btn) {
+    btn.addEventListener('mousemove', function (evt) {
+      var rect = btn.getBoundingClientRect();
+      var relX = evt.clientX - rect.left - rect.width / 2;
+      var relY = evt.clientY - rect.top - rect.height / 2;
+      btn.style.transform = 'translate(' + (relX * 0.15) + 'px, ' + (relY * 0.15) + 'px)';
+    });
+
+    btn.addEventListener('mouseleave', function () {
+      btn.style.transform = 'translate(0, 0)';
+    });
+  });
+
+  /* ----------------------------------------------------------
+     7. PARALLAX — Hero subtle float
+     ---------------------------------------------------------- */
+  var heroContent = document.querySelector('.hero-content');
+
+  window.addEventListener('scroll', function () {
+    var scrolled = window.scrollY;
+    if (scrolled < window.innerHeight) {
+      heroContent.style.transform = 'translateY(' + (scrolled * 0.25) + 'px)';
+      heroContent.style.opacity = 1 - scrolled / (window.innerHeight * 0.8);
+    }
+  });
+
+  /* ----------------------------------------------------------
+     8. BACK TO TOP
+     ---------------------------------------------------------- */
+  var backToTop = document.getElementById('backToTop');
+
+  backToTop.addEventListener('click', function () {
+    lenis.scrollTo(0);
+  });
+
+  /* ----------------------------------------------------------
+     9. CONTACT FORM — Basic Client-Side Handling
+     Connect your backend (Formspree, Netlify Forms, etc.)
+     by updating the form's action attribute or the fetch URL.
+     ---------------------------------------------------------- */
+  var contactForm = document.getElementById('contactForm');
+
+  contactForm.addEventListener('submit', function (evt) {
+    evt.preventDefault();
+
+    var submitBtn = contactForm.querySelector('.submit-btn');
+    var origText = submitBtn.textContent;
+    submitBtn.textContent = 'Sending…';
+    submitBtn.disabled = true;
+
+    // Simulate form submission — replace with real endpoint
+    setTimeout(function () {
+      submitBtn.textContent = '✓ Request Sent';
+      submitBtn.style.background = 'linear-gradient(135deg, #a8e6a3 0%, #6fcf97 100%)';
+      contactForm.reset();
+
+      setTimeout(function () {
+        submitBtn.textContent = origText;
+        submitBtn.style.background = '';
+        submitBtn.disabled = false;
+      }, 3000);
+    }, 1200);
+  });
+
+})();
+

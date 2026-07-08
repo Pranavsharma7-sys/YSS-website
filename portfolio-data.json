@@ -1,0 +1,288 @@
+{
+  "heroVideo": "hero reel.mp4",
+  "logo": "Yss potfolio/YSS LOGO.png",
+  "gallery": [
+    {
+      "category": "Ai Image generation",
+      "displayName": "AI Image Generation",
+      "items": [
+        {
+          "filename": "IMG_6969.PNG",
+          "path": "Yss potfolio/Ai Image generation/IMG_6969.PNG",
+          "type": "image",
+          "title": "IMG 6969"
+        },
+        {
+          "filename": "IMG_7384.PNG",
+          "path": "Yss potfolio/Ai Image generation/IMG_7384.PNG",
+          "type": "image",
+          "title": "IMG 7384"
+        },
+        {
+          "filename": "IMG_7393.PNG",
+          "path": "Yss potfolio/Ai Image generation/IMG_7393.PNG",
+          "type": "image",
+          "title": "IMG 7393"
+        },
+        {
+          "filename": "IMG_7396.PNG",
+          "path": "Yss potfolio/Ai Image generation/IMG_7396.PNG",
+          "type": "image",
+          "title": "IMG 7396"
+        },
+        {
+          "filename": "IMG_7420.PNG",
+          "path": "Yss potfolio/Ai Image generation/IMG_7420.PNG",
+          "type": "image",
+          "title": "IMG 7420"
+        },
+        {
+          "filename": "IMG_7511.PNG",
+          "path": "Yss potfolio/Ai Image generation/IMG_7511.PNG",
+          "type": "image",
+          "title": "IMG 7511"
+        }
+      ]
+    },
+    {
+      "category": "fashion shoots",
+      "displayName": "Fashion Shoots",
+      "items": [
+        {
+          "filename": "1-90c9741b-3347-43f7-b610-e6ac9b2f75c9.jpg",
+          "path": "Yss potfolio/fashion shoots/1-90c9741b-3347-43f7-b610-e6ac9b2f75c9.jpg",
+          "type": "image",
+          "title": "Untitled Project"
+        },
+        {
+          "filename": "10-DSC_0339.jpg",
+          "path": "Yss potfolio/fashion shoots/10-DSC_0339.jpg",
+          "type": "image",
+          "title": "DSC 0339"
+        },
+        {
+          "filename": "11-DSC_0191.jpg",
+          "path": "Yss potfolio/fashion shoots/11-DSC_0191.jpg",
+          "type": "image",
+          "title": "DSC 0191"
+        },
+        {
+          "filename": "12-DSC_0160.jpg",
+          "path": "Yss potfolio/fashion shoots/12-DSC_0160.jpg",
+          "type": "image",
+          "title": "DSC 0160"
+        },
+        {
+          "filename": "2-DSC06221.jpg",
+          "path": "Yss potfolio/fashion shoots/2-DSC06221.jpg",
+          "type": "image",
+          "title": "DSC06221"
+        },
+        {
+          "filename": "4-DSC_0473.jpg",
+          "path": "Yss potfolio/fashion shoots/4-DSC_0473.jpg",
+          "type": "image",
+          "title": "DSC 0473"
+        },
+        {
+          "filename": "branches of thought 1.mp4",
+          "path": "Yss potfolio/fashion shoots/branches of thought 1.mp4",
+          "type": "video",
+          "title": "Branches Of Thought 1"
+        },
+        {
+          "filename": "finalv2c.mp4",
+          "path": "Yss potfolio/fashion shoots/finalv2c.mp4",
+          "type": "video",
+          "title": "Finalv2c"
+        }
+      ]
+    },
+    {
+      "category": "graphic designs",
+      "displayName": "Graphic Designs",
+      "items": [
+        {
+          "filename": "Couture Clicks.png",
+          "path": "Yss potfolio/graphic designs/Couture Clicks.png",
+          "type": "image",
+          "title": "Couture Clicks"
+        },
+        {
+          "filename": "EASTER.png",
+          "path": "Yss potfolio/graphic designs/EASTER.png",
+          "type": "image",
+          "title": "EASTER"
+        },
+        {
+          "filename": "MIRCH.png",
+          "path": "Yss potfolio/graphic designs/MIRCH.png",
+          "type": "image",
+          "title": "MIRCH"
+        },
+        {
+          "filename": "Nirvainnnn.png",
+          "path": "Yss potfolio/graphic designs/Nirvainnnn.png",
+          "type": "image",
+          "title": "Nirvainnnn"
+        },
+        {
+          "filename": "rangeen retake 1.png",
+          "path": "Yss potfolio/graphic designs/rangeen retake 1.png",
+          "type": "image",
+          "title": "Rangeen Retake 1"
+        },
+        {
+          "filename": "SAVE_20251110_230638.jpg",
+          "path": "Yss potfolio/graphic designs/SAVE_20251110_230638.jpg",
+          "type": "image",
+          "title": "SAVE 20251110 230638"
+        }
+      ]
+    },
+    {
+      "category": "lifestyle shoots",
+      "displayName": "Lifestyle Shoots",
+      "items": [
+        {
+          "filename": "Dchica 1.mp4",
+          "path": "Yss potfolio/lifestyle shoots/Dchica 1.mp4",
+          "type": "video",
+          "title": "Dchica 1"
+        },
+        {
+          "filename": "Dchica 2.mp4",
+          "path": "Yss potfolio/lifestyle shoots/Dchica 2.mp4",
+          "type": "video",
+          "title": "Dchica 2"
+        },
+        {
+          "filename": "Dchica 3.mp4",
+          "path": "Yss potfolio/lifestyle shoots/Dchica 3.mp4",
+          "type": "video",
+          "title": "Dchica 3"
+        },
+        {
+          "filename": "Dchica 4.mp4",
+          "path": "Yss potfolio/lifestyle shoots/Dchica 4.mp4",
+          "type": "video",
+          "title": "Dchica 4"
+        },
+        {
+          "filename": "grids.mp4",
+          "path": "Yss potfolio/lifestyle shoots/grids.mp4",
+          "type": "video",
+          "title": "Grids"
+        }
+      ]
+    },
+    {
+      "category": "product photography",
+      "displayName": "Product Photography",
+      "items": [
+        {
+          "filename": "13.png",
+          "path": "Yss potfolio/product photography/13.png",
+          "type": "image",
+          "title": "13"
+        },
+        {
+          "filename": "4.png",
+          "path": "Yss potfolio/product photography/4.png",
+          "type": "image",
+          "title": "4"
+        },
+        {
+          "filename": "7.png",
+          "path": "Yss potfolio/product photography/7.png",
+          "type": "image",
+          "title": "7"
+        },
+        {
+          "filename": "glow toys.mp4",
+          "path": "Yss potfolio/product photography/glow toys.mp4",
+          "type": "video",
+          "title": "Glow Toys"
+        },
+        {
+          "filename": "IMG_1032.JPG.jpeg",
+          "path": "Yss potfolio/product photography/IMG_1032.JPG.jpeg",
+          "type": "image",
+          "title": "IMG 1032.JPG"
+        },
+        {
+          "filename": "IMG_1033.JPG.jpeg",
+          "path": "Yss potfolio/product photography/IMG_1033.JPG.jpeg",
+          "type": "image",
+          "title": "IMG 1033.JPG"
+        },
+        {
+          "filename": "IMG_1034.JPG.jpeg",
+          "path": "Yss potfolio/product photography/IMG_1034.JPG.jpeg",
+          "type": "image",
+          "title": "IMG 1034.JPG"
+        },
+        {
+          "filename": "IMG_1035.JPG.jpeg",
+          "path": "Yss potfolio/product photography/IMG_1035.JPG.jpeg",
+          "type": "image",
+          "title": "IMG 1035.JPG"
+        },
+        {
+          "filename": "IMG_1036.JPG.jpeg",
+          "path": "Yss potfolio/product photography/IMG_1036.JPG.jpeg",
+          "type": "image",
+          "title": "IMG 1036.JPG"
+        },
+        {
+          "filename": "IMG_1037.JPG.jpeg",
+          "path": "Yss potfolio/product photography/IMG_1037.JPG.jpeg",
+          "type": "image",
+          "title": "IMG 1037.JPG"
+        },
+        {
+          "filename": "Ready to turn your craftsmanship into cinematic content We’re currently booking for March and Ap.mp4",
+          "path": "Yss potfolio/product photography/Ready to turn your craftsmanship into cinematic content We’re currently booking for March and Ap.mp4",
+          "type": "video",
+          "title": "Ready To Turn Your Craftsmanship Into Cinematic Content We’re Currently Booking For March And Ap"
+        },
+        {
+          "filename": "soft toys.mp4",
+          "path": "Yss potfolio/product photography/soft toys.mp4",
+          "type": "video",
+          "title": "Soft Toys"
+        }
+      ]
+    },
+    {
+      "category": "Video editing",
+      "displayName": "Video Editing",
+      "items": [
+        {
+          "filename": "AQNj9af_VwyCBRhGYaAJZJ4MdKp_l6LyMEV_YN-Qm4vSbrJVnUS4CrxuMRIRixvTEuIv7dVy_uwo7WErj_sz1k7iE4e9iryHJ0mhU6Q.mp4",
+          "path": "Yss potfolio/Video editing/AQNj9af_VwyCBRhGYaAJZJ4MdKp_l6LyMEV_YN-Qm4vSbrJVnUS4CrxuMRIRixvTEuIv7dVy_uwo7WErj_sz1k7iE4e9iryHJ0mhU6Q.mp4",
+          "type": "video",
+          "title": "AQNj9af VwyCBRhGYaAJZJ4MdKp L6LyMEV YN Qm4vSbrJVnUS4CrxuMRIRixvTEuIv7dVy Uwo7WErj Sz1k7iE4e9iryHJ0mhU6Q"
+        },
+        {
+          "filename": "daredevil2.mp4",
+          "path": "Yss potfolio/Video editing/daredevil2.mp4",
+          "type": "video",
+          "title": "Daredevil2"
+        },
+        {
+          "filename": "gpus.mp4",
+          "path": "Yss potfolio/Video editing/gpus.mp4",
+          "type": "video",
+          "title": "Gpus"
+        },
+        {
+          "filename": "rishab.mp4",
+          "path": "Yss potfolio/Video editing/rishab.mp4",
+          "type": "video",
+          "title": "Rishab"
+        }
+      ]
+    }
+  ]
+}

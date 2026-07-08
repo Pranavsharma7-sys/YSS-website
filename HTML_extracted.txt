@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yaksha Smriti Studios — Premium Cinematic Visuals & Photography</title>
+  <meta name="description" content="Yaksha Smriti Studios crafts premium cinematic visuals and high-end product photography that command attention." />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="nav" id="mainNav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">Yaksha Smriti</a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#works">Works</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Book a Call</a></li>
+      </ul>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <section class="hero" id="hero">
+    <!-- ── Background: Replace the placeholder below with your video/image ── -->
+    <div class="hero-bg">
+      <div class="image-placeholder" id="heroPlaceholder">
+        [IMAGE_SOURCE: Hero Showreel Background]
+      </div>
+    </div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <p class="hero-tag">Cinematic Visuals &bull; High-End Photography</p>
+      <h1 class="hero-title">Yaksha Smriti<br/>Studios</h1>
+      <p class="hero-subtitle">We craft immersive visual stories that elevate brands from memorable to iconic.</p>
+      <a href="#contact" class="cta-btn magnetic" id="heroCta">
+        Book a Call <span class="arrow">→</span>
+      </a>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SELECTED WORKS — Portfolio Section
+       ============================================================ -->
+  <section class="section works" id="works">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Portfolio</p>
+        <h2 class="section-title">Selected Works</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="portfolio-grid">
+        <!-- ── Project 1 ── -->
+        <div class="portfolio-card reveal reveal-delay-1">
+          <div class="image-placeholder">[IMAGE_SOURCE: Project 1]</div>
+          <div class="portfolio-card-overlay">
+            <span class="portfolio-card-category">Cinematic Film</span>
+            <h3 class="portfolio-card-title">Ethereal Horizons</h3>
+          </div>
+        </div>
+
+        <!-- ── Project 2 ── -->
+        <div class="portfolio-card reveal reveal-delay-2">
+          <div class="image-placeholder">[IMAGE_SOURCE: Project 2]</div>
+          <div class="portfolio-card-overlay">
+            <span class="portfolio-card-category">Product Photography</span>
+            <h3 class="portfolio-card-title">Luxe Essence</h3>
+          </div>
+        </div>
+
+        <!-- ── Project 3 ── -->
+        <div class="portfolio-card reveal reveal-delay-1">
+          <div class="image-placeholder">[IMAGE_SOURCE: Project 3]</div>
+          <div class="portfolio-card-overlay">
+            <span class="portfolio-card-category">Brand Campaign</span>
+            <h3 class="portfolio-card-title">Noir Couture</h3>
+          </div>
+        </div>
+
+        <!-- ── Project 4 ── -->
+        <div class="portfolio-card reveal reveal-delay-2">
+          <div class="image-placeholder">[IMAGE_SOURCE: Project 4]</div>
+          <div class="portfolio-card-overlay">
+            <span class="portfolio-card-category">Commercial</span>
+            <h3 class="portfolio-card-title">Golden Hour</h3>
+          </div>
+        </div>
+
+        <!-- ── Project 5 ── -->
+        <div class="portfolio-card reveal reveal-delay-1">
+          <div class="image-placeholder">[IMAGE_SOURCE: Project 5]</div>
+          <div class="portfolio-card-overlay">
+            <span class="portfolio-card-category">Documentary</span>
+            <h3 class="portfolio-card-title">Silent Frequencies</h3>
+          </div>
+        </div>
+
+        <!-- ── Project 6 ── -->
+        <div class="portfolio-card reveal reveal-delay-2">
+          <div class="image-placeholder">[IMAGE_SOURCE: Project 6]</div>
+          <div class="portfolio-card-overlay">
+            <span class="portfolio-card-category">Editorial</span>
+            <h3 class="portfolio-card-title">Velvet Dusk</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CLIENT TESTIMONIALS
+       ============================================================ -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal" style="text-align:center;">
+        <p class="section-tag">Testimonials</p>
+        <h2 class="section-title">What Clients Say</h2>
+        <div class="section-divider" style="margin:1.5rem auto 0;"></div>
+      </div>
+
+      <div class="testimonial-viewport reveal" style="overflow:hidden;">
+        <div class="testimonial-track" id="testimonialTrack">
+
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card">
+            <div class="testimonial-quote-mark">&ldquo;</div>
+            <p class="testimonial-text">"Yaksha Smriti Studios transformed our brand vision into a cinematic masterpiece. Every frame they delivered was nothing short of gallery-worthy."</p>
+            <p class="testimonial-author">Arjun Mehta</p>
+            <p class="testimonial-company">Founder, Vellore Luxury</p>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card">
+            <div class="testimonial-quote-mark">&ldquo;</div>
+            <p class="testimonial-text">"Their attention to detail is unmatched. The product photography they created for our launch campaign drove a 3x increase in engagement."</p>
+            <p class="testimonial-author">Priya Sharma</p>
+            <p class="testimonial-company">CMO, Ethereal Cosmetics</p>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card">
+            <div class="testimonial-quote-mark">&ldquo;</div>
+            <p class="testimonial-text">"Working with YSS felt like collaborating with artists who truly understand the language of luxury. They don't just shoot — they sculpt light."</p>
+            <p class="testimonial-author">Rahul Kapoor</p>
+            <p class="testimonial-company">Creative Director, Maison Noire</p>
+          </div>
+
+          <!-- Testimonial 4 -->
+          <div class="testimonial-card">
+            <div class="testimonial-quote-mark">&ldquo;</div>
+            <p class="testimonial-text">"From concept to final cut, every interaction was premium. They delivered our brand film two days early and it exceeded every expectation."</p>
+            <p class="testimonial-author">Ananya Desai</p>
+            <p class="testimonial-company">Head of Marketing, Zenith Watches</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Carousel Controls -->
+      <div class="testimonial-controls reveal">
+        <button class="testimonial-btn" id="prevBtn" aria-label="Previous testimonial">&#8592;</button>
+        <div class="testimonial-dots" id="testimonialDots">
+          <button class="testimonial-dot active" data-index="0" aria-label="Testimonial 1"></button>
+          <button class="testimonial-dot" data-index="1" aria-label="Testimonial 2"></button>
+          <button class="testimonial-dot" data-index="2" aria-label="Testimonial 3"></button>
+          <button class="testimonial-dot" data-index="3" aria-label="Testimonial 4"></button>
+        </div>
+        <button class="testimonial-btn" id="nextBtn" aria-label="Next testimonial">&#8594;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       BOOK A CALL — Contact Section
+       ============================================================ -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact-card reveal">
+        <div class="section-header">
+          <p class="section-tag">Get in Touch</p>
+          <h2 class="section-title">Book a Call</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <!-- ── Contact Form ──
+             Connect your form backend by updating the action attribute
+             or adding JS event handling below.
+        -->
+        <form id="contactForm" action="#" method="POST" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" class="form-input" id="fullName" name="fullName" placeholder=" " required />
+              <label class="form-label" for="fullName">Full Name</label>
+            </div>
+            <div class="form-group">
+              <input type="text" class="form-input" id="companyName" name="companyName" placeholder=" " required />
+              <label class="form-label" for="companyName">Company Name</label>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <input type="email" class="form-input" id="email" name="email" placeholder=" " required />
+              <label class="form-label" for="email">Email Address</label>
+            </div>
+            <div class="form-group">
+              <input type="tel" class="form-input" id="phone" name="phone" placeholder=" " required />
+              <label class="form-label" for="phone">Phone Number</label>
+            </div>
+          </div>
+          <button type="submit" class="submit-btn magnetic">Request Consultation</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p class="footer-copy">&copy; 2026 Yaksha Smriti Studios. All rights reserved.</p>
+
+        <!-- Social Media Icons (replace # with your links) -->
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Vimeo">VM</a>
+          <a href="#" aria-label="Behance">BE</a>
+          <a href="#" aria-label="LinkedIn">LI</a>
+        </div>
+
+        <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <script src="main.js"></script>
+
+</body>
+</html>
+

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yaksha Smriti Studios — Premium Cinematic Visuals & Photography</title>
+  <meta name="description" content="Yaksha Smriti Studios crafts premium cinematic visuals and high-end product photography that command attention." />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="nav" id="mainNav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">Yaksha Smriti</a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#philosophy">About</a></li>
+        <li><a href="#works">Works</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Book a Call</a></li>
+      </ul>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <section class="hero" id="hero">
+    <!-- ── Background: Replace the placeholder below with your video/image ── -->
+    <div class="hero-bg">
+      <video autoplay muted loop playsinline class="hero-video-bg">
+        <source src="hero reel.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <p class="hero-tag">Cinematic Visuals &bull; High-End Photography</p>
+      <h1 class="hero-title">Yaksha Smriti<br/>Studios</h1>
+      <p class="hero-subtitle">We craft immersive visual stories that elevate brands from memorable to iconic.</p>
+      <a href="#contact" class="cta-btn magnetic" id="heroCta">
+        Book a Call <span class="arrow">→</span>
+      </a>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SELECTED WORKS — Portfolio Section
+       ============================================================ -->
+  <section class="section works" id="works">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Portfolio</p>
+        <h2 class="section-title">Selected Works</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <!-- Portfolio Filter Tabs -->
+      <div class="portfolio-filters" id="portfolioFilters">
+      </div>
+
+      <!-- Portfolio Dynamic Grid -->
+      <div class="portfolio-grid" id="portfolioGrid">
+        <!-- Dynamically populated by main.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CLIENT TESTIMONIALS
+       ============================================================ -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal" style="text-align:center;">
+        <p class="section-tag">Testimonials</p>
+        <h2 class="section-title">What Clients Say</h2>
+        <div class="section-divider" style="margin:1.5rem auto 0;"></div>
+      </div>
+
+      <div class="testimonial-viewport reveal" style="overflow:hidden;">
+        <div class="testimonial-track" id="testimonialTrack">
+
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card">
+            <div class="testimonial-quote-mark">&ldquo;</div>
+            <p class="testimonial-text">"They totally nailed the premium aesthetic we wanted, our new clothing drops look incredibly high-end."</p>
+            <p class="testimonial-author">Ishaan Dube</p>
+            <p class="testimonial-company">Founder, Original Divine</p>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card">
+            <div class="testimonial-quote-mark">&ldquo;</div>
+            <p class="testimonial-text">"They don't just shoot pretty videos; they deliver striking visual assets that actually convert for our campaigns."</p>
+            <p class="testimonial-author">Pravar Sharma</p>
+            <p class="testimonial-company">Founder / Marketing Director, Advertising with LUT</p>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card">
+            <div class="testimonial-quote-mark">&ldquo;</div>
+            <p class="testimonial-text">"Hands down the best creative partners we've worked with, they consistently make our clients look world-class."</p>
+            <p class="testimonial-author">Navjot</p>
+            <p class="testimonial-company">Agency Director, HAE</p>
+          </div>
+
+          <!-- Testimonial 4 -->
+          <div class="testimonial-card">
+            <div class="testimonial-quote-mark">&ldquo;</div>
+            <p class="testimonial-text">"Their lighting and framing are just on another level; they always know exactly how to get the perfect shot."</p>
+            <p class="testimonial-author">Palak Hemnani</p>
+            <p class="testimonial-company">Content Creator &amp; Model, Independent</p>
+          </div>
+
+          <!-- Testimonial 5 -->
+          <div class="testimonial-card">
+            <div class="testimonial-quote-mark">&ldquo;</div>
+            <p class="testimonial-text">"They captured the exact vibe of our cafe perfectly, the food shots literally have people walking through our doors."</p>
+            <p class="testimonial-author">Isha Ahuja</p>
+            <p class="testimonial-company">Owner, Urban Exilir Cafe</p>
+          </div>
+
+          <!-- Testimonial 6 -->
+          <div class="testimonial-card">
+            <div class="testimonial-quote-mark">&ldquo;</div>
+            <p class="testimonial-text">"Super fast, insane attention to detail, and the final visuals are exactly what we need to make our ads pop."</p>
+            <p class="testimonial-author">Ankur Gaur</p>
+            <p class="testimonial-company">Marketing Executive, Diginok</p>
+          </div>
+
+          <!-- Testimonial 7 -->
+          <div class="testimonial-card">
+            <div class="testimonial-quote-mark">&ldquo;</div>
+            <p class="testimonial-text">"As an editor, working with their footage is an absolute dream, everything is flawlessly lit and composed right out of the camera."</p>
+            <p class="testimonial-author">Sarthak Sharma</p>
+            <p class="testimonial-company">Lead Editor, FirstLight Labs</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Carousel Controls -->
+      <div class="testimonial-controls reveal">
+        <button class="testimonial-btn" id="prevBtn" aria-label="Previous testimonial">&#8592;</button>
+        <div class="testimonial-dots" id="testimonialDots">
+          <button class="testimonial-dot active" data-index="0" aria-label="Testimonial 1"></button>
+          <button class="testimonial-dot" data-index="1" aria-label="Testimonial 2"></button>
+          <button class="testimonial-dot" data-index="2" aria-label="Testimonial 3"></button>
+          <button class="testimonial-dot" data-index="3" aria-label="Testimonial 4"></button>
+          <button class="testimonial-dot" data-index="4" aria-label="Testimonial 5"></button>
+          <button class="testimonial-dot" data-index="5" aria-label="Testimonial 6"></button>
+          <button class="testimonial-dot" data-index="6" aria-label="Testimonial 7"></button>
+        </div>
+        <button class="testimonial-btn" id="nextBtn" aria-label="Next testimonial">&#8594;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PHILOSOPHY & PROCESS
+       ============================================================ -->
+  <section class="section philosophy" id="philosophy">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">About Us</p>
+        <h2 class="section-title">Philosophy &amp; Process</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="philosophy-grid">
+        <!-- Philosophy Column -->
+        <div class="philosophy-col reveal reveal-delay-1">
+          <h3 class="philosophy-subtitle">Our Philosophy</h3>
+          <p class="philosophy-text">At Yaksha Smriti Studios ("in the memory of the eternal"), we craft visual identities that leave a profound, long-lasting impression. By blending technical precision with artistic storytelling, we capture high-end, cinematic visuals that elevate your brand from being merely seen to truly unforgettable.</p>
+        </div>
+
+        <!-- Process Column -->
+        <div class="philosophy-col reveal reveal-delay-2">
+          <h3 class="philosophy-subtitle">The Creative Process</h3>
+          <p class="philosophy-text">Exceptional visuals stem from a refined, collaborative workflow:</p>
+          <ul class="process-list">
+            <li><strong>1. Onboarding &amp; Ideation:</strong> We dive deep into your brand to align on goals and develop a strong narrative framework.</li>
+            <li><strong>2. Mood Boarding:</strong> We establish the aesthetic, lighting, and cinematic tone before production.</li>
+            <li><strong>3. Execution:</strong> Utilizing top-tier equipment, we capture pristine, commercial-grade footage and photography.</li>
+            <li><strong>4. Post-Production:</strong> From advanced color grading to seamless compositing, we refine the assets, iterating closely with you until perfection.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       BOOK A CALL — Contact Section
+       ============================================================ -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact-card reveal">
+        <div class="section-header">
+          <p class="section-tag">Get in Touch</p>
+          <h2 class="section-title">Book a Call</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <!-- Calendly inline widget begin -->
+        <div class="calendly-inline-widget" data-url="https://calendly.com/yakshasmritistudios/30min?hide_event_type_details=1&hide_gdpr_banner=1&background_color=111111&text_color=ffffff&primary_color=b8b6b4" style="min-width:320px;height:700px;" data-resize="true"></div>
+        <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+        <!-- Calendly inline widget end -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p class="footer-copy">&copy; 2026 Yaksha Smriti Studios. All rights reserved.</p>
+
+        <!-- Social Media Icons (replace # with your links) -->
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Vimeo">VM</a>
+          <a href="#" aria-label="Behance">BE</a>
+          <a href="#" aria-label="LinkedIn">LI</a>
+        </div>
+
+        <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       LIGHTBOX / MEDIA VIEWER
+       ============================================================ -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close viewer">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous item">&#8592;</button>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next item">&#8594;</button>
+    <div class="lightbox-content" id="lightboxContent">
+      <!-- Dynamically loaded media -->
+    </div>
+    <div class="lightbox-caption">
+      <span class="lightbox-category" id="lightboxCategory"></span>
+      <span class="lightbox-counter" id="lightboxCounter"></span>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <script src="main.js?v=2"></script>
+
+</body>
+</html>
+
